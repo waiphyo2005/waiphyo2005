@@ -8,7 +8,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-omninovawai.com-black?style=for-the-badge&logo=vercel)](https://omninovawai.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-wai--phyo--hein-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/wai-phyo-hein)
-[![Email](https://img.shields.io/badge/Email-iamwaiphyohein7689@gmail.com-D14836?style=for-the-badge&logo=gmail)](mailto:iamwaiphyohein7689@gmail.com)
+[![Email](https://img.shields.io/badge/Email-iamwaiphyohein7689@gmail.com-D14836?style=for-the-badge&logo=gmail)](mailto:waiphein25@gmail.com)
 
 </div>
 
@@ -105,7 +105,7 @@ I'm actively looking for **software development roles** — particularly in ente
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Visit-black?style=for-the-badge)](https://omninovawai.com)
 [![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Connect-0077B5?style=for-the-badge)](https://linkedin.com/in/wai-phyo-hein)
-[![Email](https://img.shields.io/badge/📧_Email-Say_Hi-D14836?style=for-the-badge)](mailto:waiphyohein2005@gmail.com)
+[![Email](https://img.shields.io/badge/📧_Email-Say_Hi-D14836?style=for-the-badge)](mailto:waiphein25@gmail.com)
 [![Resume](https://img.shields.io/badge/📄_Resume-Download-success?style=for-the-badge)](https://omninovawai.com/resume.pdf)
 
 ---
